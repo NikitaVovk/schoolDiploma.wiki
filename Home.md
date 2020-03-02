@@ -8,3 +8,4 @@ The purpose of this engineering work was to develop a website for managing high 
 ## Documentation of the capabilities of the implemented website
 This chapter will be divided into three parts, which will present the functionality of the administrator, teacher and student.
 * ### View of the website from the administrator's side
+The figure shows the login page to which every user has access. By providing a username and password, the user can log in to the site.
