@@ -47,3 +47,64 @@ If the class has lessons, it is possible to create a timetable in the "Timetable
 
 ![Timetable Img](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/admin_schedule.png)
 
+* ### Teacher's site view
+
+After logging in to the website as a teacher, in the "Activities" tab, the user can choose the activity and date of the activity in which he wants to change or add the appropriate information. On this page, the teacher can enter grades and check student attendance. In the upper right corner, the user selects one of the possible classes, and below selects the date of the class from all possible dates, the list of which is created on the basis of the class schedule.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_lesson.png)
+
+Figure below presents the "Marks" tab, which shows all student's marks obtained for the selected class.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_marks.png)
+
+Figure below presents the 'Frequency' page with information on the frequency of students in selected classes.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_frequency.png)
+
+This page shows the percentage of attendance, which is calculated based on the number of all classes of the selected subject that have taken place to this day.
+
+On the "Exam" page, the teacher can add the subject and date of the exam, which will take place sometime in the future.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_test.png)
+
+In the "Timetables" tab, the teacher can see his own timetable, which was configured on the administrator's page.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_schedule.png)
+
+On the "My school" page, the user can see the main information about the school and see a list of students in the class in which he is the mentor.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_info.png)
+
+On the "Teacher's Data" page, the user can see personal data and change them.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/teacher_data.png)
+
+* ### Service view from the student's side
+
+After logging into the website as a student, in the "Ratings" tab, the user can see all the grades he has obtained.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_marks.png)
+
+In the 'Frequency' tab, the student can see information about their attendance at various classes.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_frequency.png)
+
+In the 'Diary' tab, the student can see his / her schedule, grades and attendance that he / she obtained during the selected week.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_dayBook.png)
+
+As you can see, the table displays the classes according to the schedule. If a student receives a grade, this grade is displayed in the appropriate place and is marked with a blue color. The red color is marked by the student's absence in one class or another.
+
+In the "Homework" tab, the student can see all the homework entered by teachers for the selected week that he or she has to complete.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_homework.png)
+
+Figure below shows the "Exam" page, where the user can see all the tests added by teachers for the next four weeks.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_test.png)
+
+On the "School and teachers" page, the student can see the main information about the school, and information about all their subjects and teachers who teach them.
+
+![](https://github.com/NikitaVovk/schoolDiploma/blob/master/Screenshots/pupil_info.png)
+
+The 'Student Data' page is identical to the 'Teacher Data' page, so it is not shown.
